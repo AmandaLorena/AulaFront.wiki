@@ -1,6 +1,7 @@
 Welcome to the AulaFront wiki!
 
 Formulario
+html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -40,6 +41,7 @@ Formulario
 </body>
 </html>
 
+css
 body {
   font-family: Arial, sans-serif;
 }
@@ -59,6 +61,8 @@ button {
   cursor: pointer;
 }
 
+js
+
 function enviarFormulario(event) {
   event.preventDefault(); // Impede o envio do formulário padrão
   var formulario = document.getElementById("formulario");
@@ -73,6 +77,7 @@ function enviarFormulario(event) {
 }
 
 calculadora
+html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -98,7 +103,7 @@ calculadora
 </body>
 </html>
 
-
+css
 body {
   font-family: Arial, sans-serif;
 }
@@ -118,6 +123,7 @@ button {
   cursor: pointer;
 }
 
+js
 function calcular() {
   var numero1 = parseFloat(document.getElementById("numero1").value);
   var operacao = document.getElementById("operacao").value;
